@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Base class representing a food delivery order
+
 class Delivery {
     protected double orderAmount;
 
@@ -13,7 +13,7 @@ class Delivery {
     }
 }
 
-// Regular delivery adds a flat delivery fee of 40.0
+
 class RegularDelivery extends Delivery {
     public RegularDelivery(double orderAmount) {
         super(orderAmount);
@@ -25,7 +25,7 @@ class RegularDelivery extends Delivery {
     }
 }
 
-// Express delivery adds a 80.0 delivery fee plus a 5% service charge
+
 class ExpressDelivery extends Delivery {
     public ExpressDelivery(double orderAmount) {
         super(orderAmount);
@@ -44,7 +44,7 @@ public class Q6 {
         int deliveryType = scanner.nextInt();
         double orderAmount = scanner.nextDouble();
 
-        // Base class reference used for runtime polymorphism
+       
         Delivery delivery;
 
         if (deliveryType == 1) {
