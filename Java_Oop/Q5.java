@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Base class demonstrating both method overriding and overloading support
+
 class Employee {
     protected String employeeName;
 
@@ -17,7 +17,7 @@ class Employee {
     }
 }
 
-// Technical employee: bonus depends on basic salary and performance rating
+
 class TechnicalEmployee extends Employee {
     private double basicSalary;
     private int rating;
@@ -33,13 +33,13 @@ class TechnicalEmployee extends Employee {
         return basicSalary * rating * 2 / 100.0;
     }
 
-    // Overloaded method accepting custom salary and rating
+   
     public double calculateBonus(double salary, int employeeRating) {
         return salary * employeeRating * 2 / 100.0;
     }
 }
 
-// Sales employee: bonus is 3% of sales amount
+
 class SalesEmployee extends Employee {
     private double salesAmount;
 
@@ -53,7 +53,7 @@ class SalesEmployee extends Employee {
         return salesAmount * 3 / 100.0;
     }
 
-    // Overloaded method calculating 3% of the supplied amount
+   
     @Override
     public double calculateBonus(double amount) {
         return amount * 3 / 100.0;
@@ -67,7 +67,7 @@ public class Q5 {
         int employeeType = scanner.nextInt();
         String employeeName = scanner.next();
 
-        // Base class reference used for runtime polymorphism
+    
         Employee employee;
         double baseEarnings;
 
