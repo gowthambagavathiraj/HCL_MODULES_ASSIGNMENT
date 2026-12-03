@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Base class representing a rentable vehicle
+
 class Vehicle {
     protected double dailyRate;
 
@@ -17,7 +17,7 @@ class Vehicle {
     }
 }
 
-// Derived class for Car with daily rate 1500.0
+
 class Car extends Vehicle {
     public Car() {
         super(1500.0);
@@ -29,7 +29,7 @@ class Car extends Vehicle {
     }
 }
 
-// Derived class for Bike with daily rate 600.0
+
 class Bike extends Vehicle {
     public Bike() {
         super(600.0);
@@ -41,7 +41,7 @@ class Bike extends Vehicle {
     }
 }
 
-// Derived class for Truck with daily rate 3000.0
+
 class Truck extends Vehicle {
     public Truck() {
         super(3000.0);
@@ -60,7 +60,7 @@ public class Q4 {
         int vehicleType = scanner.nextInt();
         int rentalDays = scanner.nextInt();
 
-        // Base class reference used for runtime polymorphism
+        
         Vehicle vehicle;
 
         if (vehicleType == 1) {
