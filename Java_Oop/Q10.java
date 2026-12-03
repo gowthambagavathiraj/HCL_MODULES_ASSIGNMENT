@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Base class representing a product in an e-commerce catalog
+
 class Product {
     protected int productId;
     protected String productName;
@@ -17,7 +17,7 @@ class Product {
     }
 }
 
-// Electronics category applies a 12% discount
+
 class ElectronicsProduct extends Product {
     public ElectronicsProduct(int productId, String productName, double price) {
         super(productId, productName, price);
@@ -29,7 +29,7 @@ class ElectronicsProduct extends Product {
     }
 }
 
-// Clothing category applies a 20% discount
+
 class ClothingProduct extends Product {
     public ClothingProduct(int productId, String productName, double price) {
         super(productId, productName, price);
@@ -41,7 +41,7 @@ class ClothingProduct extends Product {
     }
 }
 
-// Grocery category applies a 5% discount
+
 class GroceryProduct extends Product {
     public GroceryProduct(int productId, String productName, double price) {
         super(productId, productName, price);
@@ -62,7 +62,7 @@ public class Q10 {
         String productName = scanner.next();
         double price = scanner.nextDouble();
 
-        // Base class reference used for runtime polymorphism
+       
         Product product;
 
         if (productType == 1) {
