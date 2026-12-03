@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Abstract base class representing a general employee
+
 abstract class Employee {
     private int employeeId;
     private String employeeName;
@@ -18,11 +18,11 @@ abstract class Employee {
         return employeeName;
     }
 
-    // Subclasses must implement how salary is calculated
+   
     public abstract double calculateSalary();
 }
 
-// Derived class for full-time employees paid a fixed monthly salary
+
 class FullTimeEmployee extends Employee {
     private double monthlySalary;
 
@@ -37,7 +37,7 @@ class FullTimeEmployee extends Employee {
     }
 }
 
-// Derived class for contract employees paid based on working days and daily rate
+
 class ContractEmployee extends Employee {
     private int workingDays;
     private double dailyRate;
@@ -62,7 +62,7 @@ public class Q1 {
         int employeeId = scanner.nextInt();
         String employeeName = scanner.next();
 
-        // Base class reference used for runtime polymorphism
+      
         Employee employee;
 
         if (employeeType == 1) {
