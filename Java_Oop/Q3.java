@@ -1,11 +1,11 @@
 import java.util.Scanner;
 
-// Interface defining the contract for payment fee calculation
+
 interface Payment {
     double calculateFee(double amount);
 }
 
-// Credit card payment charges a 2% transaction fee
+
 class CreditCardPayment implements Payment {
     @Override
     public double calculateFee(double amount) {
@@ -13,7 +13,7 @@ class CreditCardPayment implements Payment {
     }
 }
 
-// UPI payment charges a 0.5% transaction fee
+
 class UpiPayment implements Payment {
     @Override
     public double calculateFee(double amount) {
@@ -21,7 +21,7 @@ class UpiPayment implements Payment {
     }
 }
 
-// Wallet payment charges a 1% transaction fee
+
 class WalletPayment implements Payment {
     @Override
     public double calculateFee(double amount) {
@@ -36,7 +36,7 @@ public class Q3 {
         int paymentType = scanner.nextInt();
         double paymentAmount = scanner.nextDouble();
 
-        // Interface reference used for runtime polymorphism
+       
         Payment payment;
 
         if (paymentType == 1) {
