@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Abstract base class representing a hospital doctor
+
 abstract class Doctor {
     protected double consultationCharge;
 
@@ -10,13 +10,13 @@ abstract class Doctor {
 
     public abstract String getDoctorType();
 
-    // Base implementation includes only the consultation charge
+   
     public double calculateTotalBill(double testCharges) {
         return consultationCharge;
     }
 }
 
-// General Physician with consultation charge 500.0
+
 class GeneralPhysician extends Doctor {
     public GeneralPhysician() {
         super(500.0);
@@ -28,7 +28,7 @@ class GeneralPhysician extends Doctor {
     }
 }
 
-// Specialist with consultation charge 1000.0
+
 class Specialist extends Doctor {
     public Specialist() {
         super(1000.0);
@@ -40,7 +40,7 @@ class Specialist extends Doctor {
     }
 }
 
-// Emergency Doctor with consultation charge 1500.0 plus test charges
+
 class EmergencyDoctor extends Doctor {
     public EmergencyDoctor() {
         super(1500.0);
@@ -64,7 +64,7 @@ public class Q9 {
         int doctorType = scanner.nextInt();
         double testCharges = scanner.nextDouble();
 
-        // Abstract class reference used for runtime polymorphism
+       
         Doctor doctor;
 
         if (doctorType == 1) {
