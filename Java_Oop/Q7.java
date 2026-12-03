@@ -1,13 +1,13 @@
 import java.util.Scanner;
 
-// Interface defining the access control contract
+
 interface AccessControl {
     String getRole();
     int getAccessLevel();
     boolean canAccess(int requiredLevel);
 }
 
-// Developer role with access level 1
+
 class Developer implements AccessControl {
     @Override
     public String getRole() {
@@ -25,7 +25,7 @@ class Developer implements AccessControl {
     }
 }
 
-// Manager role with access level 2
+
 class Manager implements AccessControl {
     @Override
     public String getRole() {
@@ -43,7 +43,7 @@ class Manager implements AccessControl {
     }
 }
 
-// Administrator role with access level 3
+
 class Administrator implements AccessControl {
     @Override
     public String getRole() {
@@ -68,7 +68,7 @@ public class Q7 {
         int roleType = scanner.nextInt();
         int requiredLevel = scanner.nextInt();
 
-        // Interface reference used for runtime polymorphism
+       
         AccessControl accessControl;
 
         if (roleType == 1) {
