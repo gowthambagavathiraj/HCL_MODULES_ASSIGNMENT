@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Base class representing a bank account
+
 class BankAccount {
     protected int accountNumber;
     protected double balance;
@@ -15,7 +15,7 @@ class BankAccount {
     }
 }
 
-// Derived class for savings accounts that earn interest
+
 class SavingsAccount extends BankAccount {
     private double interestRate;
 
@@ -30,7 +30,7 @@ class SavingsAccount extends BankAccount {
     }
 }
 
-// Derived class for current accounts that include an overdraft limit
+
 class CurrentAccount extends BankAccount {
     private double overdraftLimit;
 
@@ -53,7 +53,7 @@ public class Q2 {
         int accountNumber = scanner.nextInt();
         double balance = scanner.nextDouble();
 
-        // Base class reference used for runtime polymorphism
+        
         BankAccount account;
 
         if (accountType == 1) {
