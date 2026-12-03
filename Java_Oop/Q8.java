@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Abstract base class representing an online course
+
 abstract class Course {
     protected double courseFee;
 
@@ -12,13 +12,13 @@ abstract class Course {
 
     public abstract String getCourseType();
 
-    // Concrete method reusing abstract calculateDiscount()
+  
     public double calculateFinalFee() {
         return courseFee - calculateDiscount();
     }
 }
 
-// Programming course offers a 10% discount
+
 class ProgrammingCourse extends Course {
     public ProgrammingCourse(double courseFee) {
         super(courseFee);
@@ -35,7 +35,7 @@ class ProgrammingCourse extends Course {
     }
 }
 
-// Data Science course offers a 15% discount
+
 class DataScienceCourse extends Course {
     public DataScienceCourse(double courseFee) {
         super(courseFee);
@@ -52,7 +52,7 @@ class DataScienceCourse extends Course {
     }
 }
 
-// Cloud course offers a 5% discount
+
 class CloudCourse extends Course {
     public CloudCourse(double courseFee) {
         super(courseFee);
@@ -76,7 +76,7 @@ public class Q8 {
         int courseType = scanner.nextInt();
         double courseFee = scanner.nextDouble();
 
-        // Abstract class reference used for runtime polymorphism
+        
         Course course;
 
         if (courseType == 1) {
